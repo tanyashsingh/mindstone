@@ -77,8 +77,8 @@
     "tesseract.js": "^7.0.0",
     "three": "^0.187.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
     "zustand": "^5.1.0"
   },
   "build": {
